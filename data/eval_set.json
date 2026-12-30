@@ -1,0 +1,14 @@
+[
+  {"question": "6 yıldır çalışıyorum, yılda kaç gün iznim var?", "expected_source": "izin_politikasi.md", "expected_keywords": ["20 iş günü"]},
+  {"question": "İzin isteğimi ne kadar önceden yapmam lazım?", "expected_source": "izin_politikasi.md", "expected_keywords": ["5 iş gün"]},
+  {"question": "Kullanmadığım izin günleri sonraki yıla geçer mi?", "expected_source": "izin_politikasi.md", "expected_keywords": ["devredilebilir"]},
+  {"question": "Haftada kaç gün evden çalışabilirim?", "expected_source": "uzaktan_calisma.md", "expected_keywords": ["2 gün"]},
+  {"question": "Evden çalışırken internet masrafım karşılanıyor mu?", "expected_source": "uzaktan_calisma.md", "expected_keywords": ["300 TL"]},
+  {"question": "Parolam en az kaç karakter olmalı?", "expected_source": "bilgi_guvenligi.md", "expected_keywords": ["12 karakter"]},
+  {"question": "Laptopumu kaybettim, kime haber vermeliyim?", "expected_source": "bilgi_guvenligi.md", "expected_keywords": ["1 saat"]},
+  {"question": "ChatGPT'ye müşteri verisi yapıştırabilir miyim?", "expected_source": "bilgi_guvenligi.md", "expected_keywords": ["yapıştırılamaz"]},
+  {"question": "Otel için gecelik ne kadar harcayabilirim?", "expected_source": "masraf_yonetimi.md", "expected_keywords": ["3.000 TL"]},
+  {"question": "Masraf formunu en geç ne zaman yüklemeliyim?", "expected_source": "masraf_yonetimi.md", "expected_keywords": ["30 gün"]},
+  {"question": "Şirketin hisse senedi opsiyon planı nasıl işliyor?", "expected_source": null, "expected_keywords": []},
+  {"question": "Ofise köpek getirmek serbest mi?", "expected_source": null, "expected_keywords": []}
+]
